@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Addition</title>
+</head>
+<body>
+
+<h2>Addition Program</h2>
+
+First Number:
+<input type="number" id="num1"><br><br>
+
+Second Number:
+<input type="number" id="num2"><br><br>
+
+<button onclick="add()">Add</button>
+
+<h3 id="result"></h3>
+
+<script>
+function add() {
+    var a = Number(document.getElementById("num1").value);
+    var b = Number(document.getElementById("num2").value);
+    document.getElementById("result").innerHTML = "Result = " + (a + b);
+}
+</script>
+
+</body>
+</html>

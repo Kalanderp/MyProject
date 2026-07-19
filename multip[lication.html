@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiplication</title>
+</head>
+<body>
+
+<h2>Multiplication Program</h2>
+
+First Number:
+<input type="number" id="num1"><br><br>
+
+Second Number:
+<input type="number" id="num2"><br><br>
+
+<button onclick="multiply()">Multiply</button>
+
+<h3 id="result"></h3>
+
+<script>
+function multiply() {
+    var a = Number(document.getElementById("num1").value);
+    var b = Number(document.getElementById("num2").value);
+    document.getElementById("result").innerHTML = "Result = " + (a * b);
+}
+</script>
+
+</body>
+</html>
